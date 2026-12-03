@@ -31,7 +31,7 @@ export function Footer({ categories }: { categories: Category[] }) {
     <footer className="bg-brand-black text-white">
       <Container className="grid grid-cols-1 gap-12 py-16 lg:grid-cols-[1.3fr_1fr_1fr_1.2fr]">
         <div className="flex flex-col gap-4">
-          <Logo markClassName="h-14" wordmarkColor="text-white" accentColor="text-champagne" />
+          <Logo markClassName="h-20 lg:h-24" wordmarkColor="text-white" accentColor="text-champagne" />
           <p className="max-w-xs text-sm text-white/60">
             A global luxury destination for perfumes, beauty, skincare, and
             fashion accessories, curated in FCT-Abuja, Nigeria for those who
